@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wwlcome to My Profile</title>
+</head>
+
+<body id="top">
+
+    <header>
+        <h1>AALOK KUMAR KUSHWAHA</h1>
+        <p>I am one of the best future Computer Engineers of Nepal.</p>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#interests">Interests</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <img src="images/profile image.jpeg"
+                 width="150"
+                 alt="Profile picture of Aalok Kumar Kushwaha">
+
+            <p>
+                I am a third-year Computer Engineering student with a strong foundation
+                in Computer Science and a keen interest in software development, AI,
+                and Machine Learning. I am passionate about expanding my technical
+                expertise, developing practical skills, and exploring innovative
+                solutions to solve real-world challenges. My goal is to build a
+                successful career in the technology industry.
+            </p>
+
+            <p>
+                Visit <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+                MDN Web Docs</a>, my favourite place to learn HTML.
+            </p>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education">
+            <h2>Education</h2>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Level</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Bachelor-Running</td>
+                        <td>Advance College of Engineering</td>
+                        <td>2081-2085</td>
+                    </tr>
+
+                    <tr>
+                        <td>+2 Science</td>
+                        <td>Hetauda School of Management</td>
+                        <td>2078-2080</td>
+                    </tr>
+
+                    <tr>
+                        <td>SEE</td>
+                        <td>Gyan Kunj Secondary School</td>
+                        <td>2077</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Interests Section -->
+        <section id="interests">
+            <h2>Interests and Goals</h2>
+
+            <ul>
+                <li>Playing Basketball</li>
+                <li>Listening to Music</li>
+                <li>Reading Books</li>
+                <li>Adventure</li>
+            </ul>
+
+            <h3>My Goals This Semester</h3>
+
+            <ol>
+                <li>Build my own portfolio website</li>
+                <li>Learn JavaScript properly</li>
+                <li>Finish the web project on time</li>
+            </ol>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form action="#" method="post">
+
+                <div>
+                    <label for="name">Full Name:</label>
+                    <input id="name" name="name" type="text"
+                           placeholder="Enter your name" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="email">Email:</label>
+                    <input id="email" name="email" type="email"
+                           placeholder="Enter e-mail" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="phone">Phone (10 digits):</label>
+                    <input id="phone" name="phone" type="tel"
+                           pattern="[0-9]{10}"
+                           placeholder="Enter 10-digit phone number" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <p>Gender:</p>
+
+                    <input id="male" type="radio" name="gender" value="Male">
+                    <label for="male">Male</label>
+
+                    <input id="female" type="radio" name="gender" value="Female">
+                    <label for="female">Female</label>
+
+                    <input id="other" type="radio" name="gender" value="Other">
+                    <label for="other">Other</label>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="program">Program:</label>
+
+                    <select id="program" name="program" required>
+                        <option value="" disabled selected>--Select--</option>
+                        <option value="BCT">Computer Engineering</option>
+                        <option value="BEI">Electronics Engineering</option>
+                        <option value="BCE">Civil Engineering</option>
+                    </select>
+                </div>
+
+                <br>
+
+                <div>
+                    <p>Interests:</p>
+
+                    <input id="web" type="checkbox" name="interests" value="Web Development">
+                    <label for="web">Web Development</label>
+
+                    <input id="ai" type="checkbox" name="interests" value="AI">
+                    <label for="ai">AI</label>
+
+                    <input id="networks" type="checkbox" name="interests" value="Networks">
+                    <label for="networks">Networks</label>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="message">Message:</label>
+                    <br>
+                    <textarea id="message" name="message"
+                              rows="4" cols="20"></textarea>
+                </div>
+
+                <br>
+
+                <button type="submit">Submit</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2026 Aalok Kumar |
+            <a href="#top">Back to Top</a>
+        </p>
+    </footer>
+
+</body>
+</html>
