@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Figma Assignment</title>
+</head>
+<body>
+    <!-- The big container containing both left and right side -->
+    <div class="container">
+        <!-- Left section containing login form and website information -->
+        <div class="left">
+
+             <!-- Website logo  -->
+            <h2 class="logo"> Digital</h2>
+
+            <!-- Main heading describing the website -->
+            <h1 class="logo_definition">
+                Artificial Intelligence Driving<br> 
+                Results For The Travel Industry.
+            </h1>
+
+            <!-- Welcome message for users -->
+            <p class="welcome">Welcome Back! Please login to your account.</p>
+            <br>
+
+            <!-- Email section heading -->
+            <p class="email-section">✥ Email section</p>          
+            <form>
+
+                <!-- email input field -->
+                <fieldset>
+                    <label>Email Address</label>
+                    <input type="email" placeholder="example@gmail.com">
+                </fieldset>
+                       
+                <!-- password input field -->
+                <fieldset>
+                    <label>Password</label>
+                    <input id="password" type="password" value="pass1234" >
+                </fieldset>
+                    
+                <!-- Remember me checkbox -->
+                <div class="remember">
+                    <label>
+                        <input  type="checkbox">
+                            Remember Me
+                    </label>
+                     <!-- Link to recover a forgotten password -->   
+                    <a href="#">Forgot Password?</a>
+                </div>
+                 
+               <!--login and sign up buttons -->
+
+                <div class="buttons">
+                    <!-- login button -->
+                    <button class="login-button">Login</button>
+                    <!-- sign up button -->
+                    <button class="signup-button" type="button">Sign Up</button>
+                </div>
+            </form>
+
+            <!-- Another login methods(social media) -->
+            <div class="social-media-login">
+                <br>
+                <span>or login with</span>
+
+                <!-- Social media login links -->
+                <a href="facebook">Facebook</a>
+                <a href="linkedin">Linkedin</a>
+                <a href="google">Google</a>
+
+            </div>
+
+        </div>
+
+        <!-- Right section containing navigation and illustration -->
+        <div class="right">
+            
+            <nav>
+                <!-- Link to the home page (currently active) -->
+                <a href="#" class="active">Home</a>
+
+                <!-- Links to other website pages -->
+                <a href="about">About Us</a>
+                <a href="blog">Blog</a>
+                <a href="pricing">Pricing</a>
+            </nav>
+
+            <div class="img_illustration">
+
+                <!-- Display the image stored in the image folder -->
+                <img src="images/figma image.jpeg"
+                    alt="person riding a bicycle">
+
+            </div>
+        </div>
+    </div>
+        
+</body>
+</html>

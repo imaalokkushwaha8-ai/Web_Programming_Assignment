@@ -1,0 +1,184 @@
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Styles the entire webpage */
+body {
+    font-family: Arial, sans-serif;
+    background: #e9e9e9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container holding the left and right sections */
+.container {
+    width: 940px;
+    min-height: 670px;
+    display: flex;
+    background: white;
+    border: 2px solid orangered;
+}
+
+/* Left section containing the login form */
+.left {
+    width: 55%;
+    padding: 80px;
+}
+
+/* Right section containing navigation and image */
+.right {
+    width: 45%;
+    background: #f4f4f4;
+    padding: 55px 45px;
+}
+
+/* Left section */
+
+.logo_definition, .logo {
+    color: rgb(8, 8, 243);
+}
+
+.logo {
+    font-size: 21px;
+    margin-bottom: 70px;
+}
+
+/* Styles the main heading below the logo */
+.logo_definition {
+    font-size: 23px;
+    line-height: 1.55;
+    margin-bottom: 12 px;
+}
+
+/* Styles the welcome message */
+.welcome {
+    color: gray;
+    font-size: 12 px;
+    margin-bottom: 22px;
+}
+
+/* Styles the email section heading */
+.email-section {
+    color: rgb(113, 21, 205);
+}
+
+/* Creates separate rectangular boxes for email and password */
+fieldset {
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 15px 0;
+}
+
+legend {
+    padding: 0 5px;
+}
+
+/* Styles the input fields inside the rectangles */
+fieldset input {
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 5px 0;
+    box-sizing: border-box;
+}
+
+/* Places Remember Me and Forgot Password in the same row */
+.remember {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 14px 0 46px;
+    font-size: 11 px;
+    color: #666;
+}
+
+/* Places Login and Sign Up buttons in the same row */
+.buttons {
+    display: flex;
+    gap: 21px;
+}
+
+.buttons button {
+    width: 85px;
+    height: 37px;
+    cursor: pointer;
+    font-size: 12px;
+    border: 1px solid #354cff;
+}
+
+/* Styles the Login button */
+.login-button {
+    width: fit-content;
+    background: #354cff;
+    color:white;
+    padding: 5px 15px;
+
+} 
+/* Styles the Sign Up button */
+.signup-button {
+    background:white;
+    color: #354cff;
+}
+
+.social-media-login {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+/* Styles the alternative login text */
+.social-media-login span {
+    color: gray;
+    white-space: nowrap;
+}
+
+/* Styles the social media login links */
+.social-media-login a {
+    color:#354cff;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* ------Right section ----------*/
+/* Places navigation links in a horizontal row */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 34px;
+}
+
+/* Styles the navigation links */
+nav a {
+    color: #666;
+    font-size: 15px;
+    padding-bottom: 7px;
+    text-decoration: none;
+}
+
+/* Adds an underline to the active navigation link */
+nav .active {
+    border-bottom: 2px solid #354cff;
+}
+
+/* Adds space above the illustration and centers it */
+.img_illustration {
+    margin-top: 100px;
+    text-align: center;
+}
+
+/* Controls the image width and prevents it from becoming too large */
+.img_illustration img {
+    width: 100%;
+    max-width: 500px;
+    
+}
+
