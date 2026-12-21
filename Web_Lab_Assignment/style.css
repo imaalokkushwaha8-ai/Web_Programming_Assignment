@@ -1,0 +1,228 @@
+
+/* General setup */
+* {
+    margin: 10px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(227, 226, 226);
+    color: black;
+   
+}
+
+/* Header */
+.headings {
+    background-color: #203e60;
+    color: whitesmoke;
+    display: flex-row;
+    justify-content: center;
+    text-align: center;
+}
+header h1 {
+    padding-top: 20px;
+}
+
+header p {
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+/* Navigations */
+nav {
+    padding-bottom: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+nav a:hover {
+    color: greenyellow;
+}
+
+/* Different sections */
+
+/* About Section */
+#about {
+    padding: 18px;
+    box-shadow: 0 4px 12px white;
+    background-color: #fff;
+    padding-bottom: 20px;
+    border-radius: 10px;
+}
+
+#about h2 {
+    color: #203e60;
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+#about p {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+/* Profile image illustration */
+.profile-img {
+    width: 140px;
+    height: 180px;
+    margin: 5px 0 12px;
+}
+
+
+/* Education Section */
+
+#education {
+    padding: 18px;
+    box-shadow: 0 4px 12px white;
+    border-radius: 10px;
+    background-color: #fff;
+}
+
+#education h2 {
+    color: #203e60;
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+/* Education Table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    color: white;
+    background-color: #203e60;
+    text-align: left;
+    font-size: 16px;
+    padding: 8px;
+}
+
+td {
+    background-color: white;
+    color: black;
+    font-size: 14px;
+    padding: 5px;
+}
+
+
+/* Interests Section */
+
+#interests {
+    background-color: #fff;
+    box-shadow: 0 4px 12px white;
+    border-radius: 10px;
+    padding: 18px;
+    
+}
+
+#interests h2 {
+    color: #203e60;
+    padding: 5px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.interest-container {
+    display: flex;
+    gap: 80px;
+    margin-top: 20px;
+}
+
+.interest-box {
+    flex: 1;
+}
+
+.interest-box h3 {
+    color: #203e60;
+    margin-bottom: 15px;
+}
+
+.interest-box ul,
+.interest-box ol {
+    padding-left: 25px;
+    margin: 0;
+}
+
+.interest-box li {
+    margin-bottom: 8px;
+}
+
+
+
+
+/* Contact Section */
+
+#contact {
+    padding: 18px;
+    box-shadow: 0 4px 12px white;
+    border-radius: 10px;
+    background-color: #fff;
+}
+
+#contact h2 {
+    color: #203e60;
+    font-size: 28px;
+    padding: 20px;
+}
+
+form label {
+    display: block;
+    font-size: 15px;
+    margin: 10px 10px 5px;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form textarea,
+form select {
+    display: block;
+    width: 100%;
+    padding: 9px;
+    border-radius: 8px;
+    border: 1px solid;
+}
+
+form fieldset label {
+    display: inline-block;
+}
+
+form input[type="radio"],
+form input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+form textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+/* Submit Button */
+button {
+    background-color: #203e60;
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+button:hover {
+    background-color: rgb(238, 127, 43);
+}
+
+/* Footer portion */
+
+footer {
+    background-color: #dce6f4;
+    color: #333;
+    text-align: center;
+    box-shadow: 0 4px 12px white;
+    padding: 20px;
+}
