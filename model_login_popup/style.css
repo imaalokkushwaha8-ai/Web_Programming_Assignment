@@ -1,0 +1,149 @@
+
+/* Universal Selector */
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f6f6;
+    color: black;
+    margin: 50px auto;
+    max-width: 800px;
+}
+
+/* Header Styling */
+header {
+    box-shadow: 0 4px 12px rgb(203, 173, 173);
+    padding: 20px;
+}
+
+/* Navigation Styling */
+nav {
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* Login Button */
+#loginBtn {
+    background-color: rgb(91, 91, 213);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* Login Button Hover Effect */
+#loginBtn:hover {
+    background-color: green;
+}
+
+/* Main Section */
+main {
+    background-color: #f8f6f6;
+    color: black;
+    margin: 50px;
+    box-shadow: 0 4px 12px rgb(203, 173, 173);
+    padding: 50px;
+    text-align: center;
+}
+
+
+
+h1 {
+    color: rgb(207, 142, 11);
+    padding-bottom: 20px;
+    font-size: larger;
+    text-align: center;
+    font-size: 28px;
+}
+
+p {
+    color: rgb(11, 207, 83);
+    padding-bottom: 20px;
+    font-size: larger;
+    text-align: center;
+}
+/* Popup Form */
+form {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 400px;
+    max-width: calc(100% - 30px);
+    padding: 40px;
+
+    background-color: #f8f6f6;
+    box-shadow: 0 4px 12px rgb(203, 173, 173);
+    border-radius: 8px;
+
+    z-index: 2;
+}
+
+/* Form Heading */
+form h3 {
+    color: rgb(12, 112, 152);
+    padding-bottom: 20px;
+    font-size: larger;
+    text-align: center;
+}
+
+/* Form Group */
+.form-group {
+    padding-bottom: 8px;
+}
+
+/* Labels */
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 20px;
+    color: rgb(111, 0, 255);
+}
+
+/* Input Fields */
+.form-group input {
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+/* Submit Button */
+.submit-btn {
+    width: 100%;
+    color: white;
+    background-color: rgb(91, 91, 213);
+    padding: 8px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Submit Button Hover Effect */
+.submit-btn:hover {
+    background-color: green;
+}
+
+/* Dark Background Overlay */
+.popup-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
