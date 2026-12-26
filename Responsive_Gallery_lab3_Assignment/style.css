@@ -1,0 +1,116 @@
+
+/* General styling */
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    background-color:  #dde1e6;
+    margin: 50px;
+    padding: 0px;
+    border: 2px solid black;
+}
+
+/* Header  styling*/
+header {
+    background-color: #0f3868;
+    color: white;
+    text-align: center;
+    padding: 50px;
+}
+
+h1,p {
+    padding: 5px;
+}
+
+/* Navigations styling */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding-top: 15px;
+}
+nav a {
+    color: whitesmoke;
+    gap: px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: greenyellow;
+}
+
+/* About section */
+#about {
+    padding: 20px;
+    box-shadow: 0 4px 12px whitesmoke;
+}
+
+h2 {
+    color: #0f3868;
+    padding: 10px;
+}
+
+/* Gallery section */
+#mygallery {
+    padding: 20px;
+    text-align: start;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto;
+    gap: 20px;
+}
+
+.box {
+    border: 2px solid white;
+    padding: 5px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px whitesmoke;
+    
+}
+
+/* Image Boxes */
+.box img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    
+}
+
+/* Contact Section */
+#contact {
+    margin-top: 20px;
+    padding: 20px;
+    text-align: center;
+    background-color: #a2b5ca;
+    box-shadow: 0 4px 12px whitesmoke;
+}
+
+
+/* Responsive Design */
+@media screen and (max-width: 900px) {
+
+    .gallery {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+/* Responsive Design */
+@media screen and (max-width: 600px) {
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+}
