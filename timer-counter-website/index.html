@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TimeMaster - Timer and Counter</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jQuery Library -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo">
+            ⏱ Time<span>Master</span>
+        </div>
+
+        <!-- Digital Clock -->
+        <div class="digital-clock">
+            <span>◷</span>
+            <span id="clock">00:00:00</span>
+        </div>
+
+    </header>
+
+
+    <!-- Main Dashboard -->
+    <main class="dashboard">
+
+        <!-- Main Content -->
+        <div class="main-content">
+
+            <!-- Top Bar -->
+            <div class="top-bar">
+
+                <div class="menu-container">
+
+                    <button id="menuBtn"
+                        class="menu-btn"
+                        aria-label="Open navigation menu"
+                        aria-expanded="false">
+
+                        ☰
+
+                    </button>
+
+                    <!-- Hamburger Menu -->
+                    <nav id="navigationMenu" class="navigation-menu">
+
+                        <button class="nav-btn active"
+                            data-section="countdown"
+                            data-title="Countdown Timer">
+
+                            ⏳ Countdown Timer
+
+                        </button>
+
+                        <button class="nav-btn"
+                            data-section="stopwatch"
+                            data-title="Stopwatch">
+
+                            ⏱ Stopwatch
+
+                        </button>
+
+                        <button class="nav-btn"
+                            data-section="counter"
+                            data-title="Click Counter">
+
+                            🔢 Click Counter
+
+                        </button>
+
+                    </nav>
+
+                </div>
+
+
+                <div class="page-heading">
+
+                    <h2 id="pageTitle">Countdown Timer</h2>
+
+                    <p>Manage your time efficiently</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- ========================= -->
+            <!-- COUNTDOWN TIMER -->
+            <!-- ========================= -->
+
+            <section id="countdown" class="tool-section active">
+
+                <div class="tool-card">
+
+                    <div class="tool-icon">⏳</div>
+
+                    <h2>Countdown Timer</h2>
+
+                    <p class="description">
+                        Focus on your work and manage your time.
+                    </p>
+
+
+                    <!-- Timer Display -->
+                    <div class="timer-display" id="timerDisplay">
+
+                        05:00
+
+                    </div>
+
+
+                    <p id="timerMessage" class="message">
+
+                        Ready to start!
+
+                    </p>
+
+
+                    <!-- Increase and Decrease -->
+                    <div class="adjust-buttons">
+
+                        <button class="btn adjust"
+                            data-action="increase">
+
+                            ＋ Increase 1 Min
+
+                        </button>
+
+                        <button class="btn adjust"
+                            data-action="decrease">
+
+                            － Decrease 1 Min
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- Timer Controls -->
+                    <div class="control-buttons">
+
+                        <button class="btn start"
+                            id="timerToggle"
+                            data-action="timer-toggle">
+
+                            ▶ Start
+
+                        </button>
+
+                        <button class="btn reset"
+                            data-action="timer-reset">
+
+                            ↻ Reset
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ========================= -->
+            <!-- STOPWATCH -->
+            <!-- ========================= -->
+
+            <section id="stopwatch" class="tool-section">
+
+                <div class="tool-card">
+
+                    <div class="tool-icon">⏱</div>
+
+                    <h2>Stopwatch</h2>
+
+                    <p class="description">
+                        Track your activity and measure elapsed time.
+                    </p>
+
+
+                    <!-- Stopwatch Display -->
+                    <div class="timer-display"
+                        id="stopwatchDisplay">
+
+                        00:00:00
+
+                    </div>
+
+
+                    <p id="stopwatchMessage" class="message">
+
+                        Ready to start!
+
+                    </p>
+
+
+                    <!-- Stopwatch Controls -->
+                    <div class="control-buttons">
+
+                        <button class="btn start"
+                            id="stopwatchToggle"
+                            data-action="stopwatch-toggle">
+
+                            ▶ Start
+
+                        </button>
+
+                        <button class="btn reset"
+                            data-action="stopwatch-reset">
+
+                            ↻ Reset
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ========================= -->
+            <!-- CLICK COUNTER -->
+            <!-- ========================= -->
+
+            <section id="counter" class="tool-section">
+
+                <div class="tool-card">
+
+                    <div class="tool-icon">🔢</div>
+
+                    <h2>Click Counter</h2>
+
+                    <p class="description">
+                        Count anything with a simple click.
+                    </p>
+
+
+                    <!-- Counter Display -->
+                    <div class="counter-display"
+                        id="counterDisplay">
+
+                        0
+
+                    </div>
+
+
+                    <p class="message">
+                        Increase or decrease your count.
+                    </p>
+
+
+                    <!-- Counter Controls -->
+                    <div class="control-buttons">
+                    
+                        <button class="btn start"
+                            data-action="increment">
+
+                            ＋ Tap
+
+                        </button>                 
+
+                        <button class="btn pause"
+                            data-action="decrement">
+
+                            − Decrement
+
+                        </button>
+
+                        <button class="btn reset"
+                            data-action="counter-reset">
+
+                            ↻ Reset
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Footer -->
+            <footer>
+
+                <p>
+                    © 2026 TimeMaster | Timer and Counter Dashboard
+                </p>
+
+            </footer>
+
+        </div>
+
+    </main>
+
+</body>
+</html>
