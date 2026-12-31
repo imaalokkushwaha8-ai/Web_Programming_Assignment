@@ -1,0 +1,77 @@
+
+/* general reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+
+body {
+    padding: 10px;
+    background-color: rgb(243, 243, 249);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Heading Styling */
+
+#headings {
+    color: #026690;
+    padding-bottom: 20px;
+}
+
+/* Input section  */
+#name-input {
+    width: 180px;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 4px;
+    border: 1px solid black;
+}
+
+#marks-input {
+    width: 120px;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 4px;
+    border: 1px solid black;
+}
+
+#add-btn {
+    padding: 5px 20px;
+    height: 35px;
+    margin: 5px 0 20px;
+    color: white;
+    background-color: rgb(4, 4, 104);
+    border-radius: 6px;
+    border: 0;
+    cursor: pointer;
+}
+
+/* Error message styling */
+
+#message {
+    color: red;
+}
+
+/* Style for List of students and their marks */
+
+#marks-obtained {
+    margin: 20px;
+}
+
+.pass {
+    color: green;
+}
+
+.fail {
+    color: red;
+}
+
+
+#summary {
+    margin: 20px;
+    font-weight: bold;
+}
